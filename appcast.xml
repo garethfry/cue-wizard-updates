@@ -4,6 +4,20 @@
         <title>Cue Wizard</title>
         <item>
             <title>2.0</title>
+            <pubDate>Thu, 31 Dec 2026 14:10:18 +0000</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue-Wizard-2.0b6.zip" length="3932119" type="application/octet-stream" sparkle:edSignature="hcq94FcGkDQvSEpKVjd1iVa0BlPM17rILZtz7nKd+zUx9Qvva62t+gteFKrOsB+7jUKEfUxSbxnX8HPfo1Y/BQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue%20Wizard6-5.delta" sparkle:deltaFrom="5" length="1306082" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lysp+cZcRch0RX9eQZ6x1VCjBicsNwEjLlFyQlOt6wGHWx8s8xpwMdrJiLRENZzt3le6USiqJUlXigDQm3XGBw=="/>
+                <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue%20Wizard6-4.delta" sparkle:deltaFrom="4" length="1365006" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qTWEWtNSTO5Ei+OTJFzvH9uuWgglvM9khhmwx3oaZNjP23KOZ/Plz5XeUpBWj+AW7KXJ/6i6By97jXgjDFKbCA=="/>
+                <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue%20Wizard6-3.delta" sparkle:deltaFrom="3" length="1369698" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GA56pAeq4N3cpQSBlYm0CYs75+uOhk+FoemOUHskoG02clyTsDL+Q4rEJ8lkAzn22xcDzWXxy1SAYAq2f3wzBQ=="/>
+                <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue%20Wizard6-2.delta" sparkle:deltaFrom="2" length="1380490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="D959wAkHRmSGAEwQNCKt/2gYMBa1cnx5q349cq6pGXMOFXVH59MfYY1NPiv/GRu9xOeHmbTxiCBnOjUbgglpAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.0</title>
             <pubDate>Sun, 27 Dec 2026 22:51:48 +0000</pubDate>
             <sparkle:version>5</sparkle:version>
             <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
@@ -27,18 +41,6 @@
             <sparkle:deltas>
                 <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue%20Wizard4-3.delta" sparkle:deltaFrom="3" length="172538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="D4HBssFXD8a+FWSo2YR5/9ureEdvnV48Zr8DSWz/k8h75dFF/RTC/OppnHNMapbDJzzgiecZwPIYkZLZyzflDQ=="/>
                 <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue%20Wizard4-2.delta" sparkle:deltaFrom="2" length="318706" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="220xdx0FKUWFQiSCszvZXIdumKIMCVHxYxm/aW3FC4dsLGj2O0RnaXjX9epfPw4QvQPohupiAQkSeCOD0SfFDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.0</title>
-            <pubDate>Sun, 27 Dec 2026 09:59:32 +0000</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://garethfry.github.io/cue-wizard-updates/Cue-Wizard-2.0b3.md</sparkle:releaseNotesLink>
-            <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue-Wizard-2.0b3.zip" length="3398270" type="application/octet-stream" sparkle:edSignature="XJ7xu8cWqBB5DhLHQt5/R5aWr/yqEzXbx7J8BFarV+GQI2tPTcKe27Ku5lLOfiYWv6m9Ohj2hSjqbHN8AHjsCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://garethfry.github.io/cue-wizard-updates/Cue%20Wizard3-2.delta" sparkle:deltaFrom="2" length="316650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/dgCpJ9SCQ7V2t8S7yKhgMX025zt2S5lutq9z/p6TRxV+1fklv+JJdt/WPm3g/dUcEHXSMTIFZWscQ6z79ZVCw=="/>
             </sparkle:deltas>
         </item>
     </channel>
